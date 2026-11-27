@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Award, CheckCircle2, GraduationCap } from 'lucide-react';
 import Contact from './components/Contact';
+import FieldJournal from './components/FieldJournal';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import ProjectCard from './components/ProjectCard';
@@ -55,6 +56,7 @@ export default function App() {
               {recruiterHighlights.map((item) => <li key={item}>{item}</li>)}
             </ul>
           </div>
+          <FieldJournal language={language} />
         </Section>
 
         <Section id="about" eyebrow="Profile" title={t.aboutTitle} subtitle={t.aboutSubtitle}>

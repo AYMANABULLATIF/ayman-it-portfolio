@@ -275,7 +275,7 @@ export const skillGroups = [
   {
     title: 'Languages',
     subtitle: '言語',
-    items: ['Arabic native', 'English fluent', 'Japanese daily conversation'],
+    items: ['Native Arabic', 'Fluent English', 'Conversational Japanese'],
   },
 ];
 

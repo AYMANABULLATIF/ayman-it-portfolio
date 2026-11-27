@@ -14,12 +14,22 @@ export default function Hero({ t }) {
             <MapPin size={16} aria-hidden="true" />
             <span>{personal.location}</span>
             <span className="h-1 w-1 rounded-full bg-slate-400" />
-            <span>English fluent / Japanese daily conversation</span>
+            <span>Fluent English / Conversational Japanese</span>
           </div>
 
-          <h1 className="max-w-4xl text-4xl font-semibold tracking-tight text-ink dark:text-white sm:text-5xl lg:text-6xl">
-            {personal.name}
-          </h1>
+          <div className="flex items-center gap-4 sm:gap-6">
+            <div className="relative size-20 shrink-0 overflow-hidden rounded-lg bg-slate-900 sm:size-28">
+              <img
+                src={`${import.meta.env.BASE_URL}ayman-portrait.jpg`}
+                alt={personal.name}
+                className="absolute left-1/2 top-0 h-auto w-[175%] max-w-none -translate-x-1/2"
+                fetchPriority="high"
+              />
+            </div>
+            <h1 className="min-w-0 text-3xl font-semibold text-ink dark:text-white sm:text-5xl">
+              {personal.name}
+            </h1>
+          </div>
           <p className="mt-4 max-w-full break-words text-xl font-semibold leading-tight text-support dark:text-sky-300 sm:text-2xl">
             {t.heroTitle}
           </p>

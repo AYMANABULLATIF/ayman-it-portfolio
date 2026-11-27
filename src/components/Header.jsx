@@ -10,8 +10,12 @@ export default function Header({ labels, language, onLanguageChange, isDark, onT
         aria-label="Main navigation"
       >
         <a href="#top" className="flex items-center gap-3" aria-label="Ayman Abdullatif home">
-          <span className="grid h-10 w-10 place-items-center rounded-lg bg-slate-900 text-sm font-bold text-white dark:bg-white dark:text-slate-950">
-            AA
+          <span className="relative size-10 shrink-0 overflow-hidden rounded-lg bg-slate-900">
+            <img
+              src={`${import.meta.env.BASE_URL}ayman-portrait.jpg`}
+              alt=""
+              className="absolute left-1/2 top-0 h-auto w-[210%] max-w-none -translate-x-1/2"
+            />
           </span>
           <span className="hidden leading-tight sm:block">
             <span className="block text-sm font-semibold text-ink dark:text-white">

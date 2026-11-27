@@ -14,24 +14,23 @@ export const personal = {
 export const copy = {
   en: {
     nav: ['About', 'Projects', 'Skills', 'Experience', 'Contact'],
-    heroTitle: 'Entry-Level IT Support / Helpdesk Candidate in Japan',
+    heroTitle: 'Field Service & Automation Engineer',
     heroTagline:
-      'IT Engineering graduate in Chiba building practical ticket triage, knowledge base, user support, asset, incident, and audit-log tools for bilingual support environments.',
+      'I support AGV commissioning and on-site troubleshooting in Japan, working directly with customer teams and international engineering teams. My background spans electrical installation, industrial maintenance, and IT support.',
     heroBullets: [
-      'Based in Japan',
-      'English fluent',
-      'Japanese daily conversation',
-      'Helpdesk and desktop support focused',
-      'Windows/Linux troubleshooting foundation',
+      'AGV commissioning',
+      'Electrical troubleshooting',
+      'Customer site support',
     ],
     viewProjects: 'View Projects',
+    fieldWork: 'See Field Experience',
     viewGithub: 'View GitHub',
     contactMe: 'Contact Me',
     downloadResume: 'Download Resume',
     aboutTitle: 'About',
     aboutSubtitle: '自己紹介',
     about:
-      'I am an Information Technology Engineering graduate based in Chiba, Japan. I have experience in IT support, Windows/Linux troubleshooting, system monitoring, databases, and structured technical work environments. I have also worked in Japanese industrial and production workplaces, which helped me build strong habits in safety, accuracy, teamwork, reporting, and following procedures. I am now focused on transitioning into IT Support, Helpdesk, Desktop Support, or Junior IT Operations roles in Japan.',
+      'I am an Information Technology Engineering graduate based in Chiba. At Jaten, I support AGV commissioning and service at customer sites. Earlier roles gave me hands-on experience with electrical installation, industrial maintenance, production support, and Windows/Linux troubleshooting.',
     projectsTitle: 'Featured Projects',
     projectsSubtitle: '実務に近いITサポートプロジェクト',
     whyTitle: 'Why These Projects Matter',
@@ -51,28 +50,27 @@ export const copy = {
     technologies: 'Technologies',
     openTo: 'Open to',
     footer:
-      'Built for IT Support, Helpdesk, Desktop Support, and Junior IT Operations applications in Japan.',
+      'Field service, industrial automation, and technical support in Japan.',
   },
   ja: {
     nav: ['概要', 'プロジェクト', 'スキル', '職務経験', '連絡先'],
-    heroTitle: '日本でITサポート / ヘルプデスク職を目指しています',
+    heroTitle: 'フィールドサービス・自動化エンジニア',
     heroTagline:
-      'IT Engineering卒業後、バイリンガル環境向けの実践的なヘルプデスク・IT運用ツールを制作しています。',
+      '日本の顧客現場でAGVの立ち上げ支援と不具合対応を担当し、顧客担当者や海外の技術チームと連携しています。電気工事、設備保全、ITサポートの経験があります。',
     heroBullets: [
-      '日本在住',
-      '英語: 流暢',
-      '日本語: 日常会話',
-      'ITサポート / ヘルプデスク志望',
-      '現場での技術経験',
+      'AGV立ち上げ支援',
+      '電気系統の不具合調査',
+      '顧客現場での技術支援',
     ],
     viewProjects: 'プロジェクトを見る',
+    fieldWork: '現場経験を見る',
     viewGithub: 'GitHubを見る',
     contactMe: '連絡する',
     downloadResume: '履歴書PDF',
     aboutTitle: 'About',
     aboutSubtitle: '自己紹介',
     about:
-      '千葉県在住のInformation Technology Engineering卒業生です。ITサポート、Windows/Linuxトラブルシューティング、システム監視、データベース、手順を重視する技術業務の経験があります。日本の産業・生産現場でも働き、安全、正確さ、チームワーク、報告、手順遵守の習慣を身につけました。現在は日本でITサポート、ヘルプデスク、デスクトップサポート、Junior IT Operations職への転職を目指しています。',
+      '千葉県在住で、大学ではIT工学を学びました。現在はJatenで顧客現場のAGV立ち上げと保守対応を支援しています。これまでに電気工事、設備保全、生産支援、Windows/Linuxの不具合対応を経験しました。',
     projectsTitle: 'Featured Projects',
     projectsSubtitle: '実務に近いITサポートプロジェクト',
     whyTitle: 'Why These Projects Matter',
@@ -92,18 +90,18 @@ export const copy = {
     technologies: '使用技術',
     openTo: '希望職種',
     footer:
-      '日本でのIT Support、Helpdesk、Desktop Support、Junior IT Operations応募向けに作成。',
+      '日本でのフィールドサービス、産業自動化、技術支援。',
   },
 };
 
 export const quickFit = [
   {
     label: 'Target roles',
-    value: 'IT Support, Helpdesk, Desktop Support, Junior IT Operations',
+    value: 'Field Service Engineering, Industrial Automation, Technical Support',
   },
   {
     label: 'Support strengths',
-    value: 'Ticket triage, troubleshooting, documentation, user communication',
+    value: 'Commissioning support, fault diagnosis, recovery checks, customer updates',
   },
   {
     label: 'Technical base',
@@ -116,11 +114,21 @@ export const quickFit = [
 ];
 
 export const recruiterHighlights = [
-  'IT Engineering graduate with practical support-focused projects',
-  'Can work across English and daily Japanese workplace communication',
-  'Comfortable with structured procedures, reporting, and careful documentation',
-  'Looking for entry-level support work where learning, accuracy, and user service matter',
+  'Received a 25% salary increase after two months of on-site work at Jaten.',
+  'Received a salary increase within the first three months in each of my three most recent roles.',
 ];
+
+export const fieldExperience = [{
+  company: 'Jaten',
+  role: 'AGV Field Service & Commissioning',
+  location: 'Japan | Unilever Japan customer site',
+  period: 'Current role',
+  bullets: [
+    'Supported automated guided vehicle (AGV) commissioning across Jaten’s China-based engineering team, where English use was limited, and a primarily Japanese customer team, with project engineering support from Thailand and China.',
+    'Communicated directly with Unilever Japan staff using Japanese only for on-site conversations. My Japanese is conversational, and I use it for practical customer communication.',
+    'Handled on-site fault investigation and recovery checks while keeping customer staff and engineers informed about equipment status and next steps.',
+  ],
+}];
 
 export const projects = [
   {
@@ -184,6 +192,11 @@ export const projectValue = [
 ];
 
 export const skillGroups = [
+  {
+    title: 'Field Service & Automation',
+    subtitle: '現場対応・自動化',
+    items: ['AGV commissioning support', 'Electrical fault isolation', 'Sensor and cable checks', 'Return-to-service verification', 'Customer updates'],
+  },
   {
     title: 'Helpdesk & IT Support',
     subtitle: 'ヘルプデスク',
@@ -271,7 +284,7 @@ export const experience = [
     company: 'Kotobuki Co., Ltd.',
     role: 'Electrical Technician',
     location: 'Japan',
-    period: 'May 2026 - Present',
+    period: 'From May 2026',
     relevance: 'Transferable to IT support: technical troubleshooting, safety, accuracy, reporting, Japanese workplace communication',
     bullets: [
       'Technical installation and maintenance work in industrial/construction environments',

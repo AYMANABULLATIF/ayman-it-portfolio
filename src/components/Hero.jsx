@@ -1,4 +1,4 @@
-import { ArrowDown, ExternalLink, FileDown, Github, Mail, MapPin } from 'lucide-react';
+import { ArrowDown, Github, Mail, MapPin } from 'lucide-react';
 import { personal } from '../data/profile';
 
 export default function Hero({ t }) {
@@ -8,7 +8,7 @@ export default function Hero({ t }) {
       className="relative overflow-hidden border-b border-slate-200 bg-slate-50 dark:border-white/10 dark:bg-slate-950"
     >
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(37,99,235,0.14),transparent_34%),radial-gradient(circle_at_80%_20%,rgba(15,118,110,0.14),transparent_30%)]" />
-      <div className="relative mx-auto grid min-h-[calc(100vh-66px)] max-w-6xl items-center gap-10 px-4 py-16 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
         <div className="min-w-0">
           <div className="mb-5 inline-flex flex-wrap items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-600 shadow-sm dark:border-white/10 dark:bg-white/5 dark:text-slate-300">
             <MapPin size={16} aria-hidden="true" />
@@ -26,10 +26,6 @@ export default function Hero({ t }) {
           <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-300">
             {t.heroTagline}
           </p>
-          <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600 dark:text-slate-300">
-            Focused on user support, clear documentation, careful escalation, and practical
-            troubleshooting in Japanese workplace environments.
-          </p>
 
           <div className="mt-7 flex flex-wrap gap-2">
             {t.heroBullets.map((item) => (
@@ -43,7 +39,11 @@ export default function Hero({ t }) {
           </div>
 
           <div className="mt-9 flex flex-wrap gap-3">
-            <a className="btn btn-primary" href="#projects">
+            <a className="btn btn-primary" href="#field-service">
+              <ArrowDown size={18} aria-hidden="true" />
+              {t.fieldWork}
+            </a>
+            <a className="btn btn-secondary" href="#projects">
               <ArrowDown size={18} aria-hidden="true" />
               {t.viewProjects}
             </a>
@@ -60,10 +60,6 @@ export default function Hero({ t }) {
               <Mail size={18} aria-hidden="true" />
               {t.contactMe}
             </a>
-            <a className="btn btn-quiet" href={personal.resumePath} download>
-              <FileDown size={18} aria-hidden="true" />
-              {t.downloadResume}
-            </a>
           </div>
         </div>
 
@@ -71,23 +67,22 @@ export default function Hero({ t }) {
           <div className="mb-5 flex items-center justify-between border-b border-slate-200 pb-4 dark:border-white/10">
             <div>
               <p className="text-sm font-semibold text-ink dark:text-white">
-                Support Readiness Snapshot
+                Engineering at a Glance
               </p>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                ヘルプデスク応募向けプロフィール
+                技術経験の概要
               </p>
             </div>
             <span className="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700 dark:bg-teal-400/10 dark:text-teal-200">
-              Available
+              Japan
             </span>
           </div>
 
           <div className="grid gap-3">
             {[
-                ['Target', 'Entry-level IT Support / Helpdesk / Desktop Support'],
-                ['Project evidence', 'Ticket triage, KB search, users, assets, incidents, audit logs'],
-                ['Technical base', 'Windows, Linux, networking basics, monitoring, SQL'],
-                ['Japan readiness', 'Daily Japanese communication, safety, accuracy, reporting'],
+                ['Current work', 'AGV commissioning and customer site support at Jaten'],
+                ['Earlier experience', 'Electrical installation, industrial maintenance, Windows/Linux support'],
+                ['Customer communication', 'Fluent English and conversational Japanese used directly on site'],
             ].map(([label, value]) => (
               <div
                 key={label}
@@ -103,11 +98,6 @@ export default function Hero({ t }) {
             ))}
           </div>
 
-          <div className="mt-5 overflow-hidden rounded-md bg-slate-900 p-4 font-mono text-xs leading-6 text-slate-100 dark:bg-black">
-            <p>&gt; ticket.status: triaged</p>
-            <p>&gt; user.language: English / Japanese daily conversation</p>
-            <p>&gt; next_step: interview_ready</p>
-          </div>
         </div>
       </div>
     </section>

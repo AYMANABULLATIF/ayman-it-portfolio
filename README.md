@@ -1,6 +1,6 @@
-# Ayman Abdullatif | IT Support Portfolio
+# Ayman Abdullatif | Engineering Portfolio
 
-Recruiter-friendly personal portfolio for Ayman Abdullatif, focused on entry-level IT Support, Helpdesk, Desktop Support, and Junior IT Operations roles in Japan.
+Engineering portfolio for Ayman Abdullatif, focused on field service and industrial automation roles in Japan. It covers AGV commissioning and customer site support at Jaten, earlier electrical and industrial work, and hands-on IT support.
 
 The portfolio is designed to be scanned quickly by hiring teams. It emphasizes practical support projects, Windows/Linux troubleshooting foundations, documentation habits, workplace discipline from Japanese technical environments, and English/Japanese readiness without exaggerating experience.
 
@@ -8,7 +8,7 @@ The portfolio is designed to be scanned quickly by hiring teams. It emphasizes p
 
 - Clean one-page portfolio for Japan-based IT support applications
 - Strong hero section with target roles, location, languages, and support focus
-- 30-second recruiter summary for quick screening
+- Jaten commissioning experience and a field troubleshooting case study
 - Two featured Streamlit projects showing helpdesk and IT operations thinking
 - Skills grouped around support work: ticket triage, OS, networking, monitoring, databases, tools, cloud basics, and languages
 - Experience timeline with honest transferability notes for non-IT Japan roles
@@ -86,7 +86,7 @@ The resume button points to:
 public/resume-ayman-abdullatif.pdf
 ```
 
-A safe placeholder PDF is included so the download button does not break. Replace it with the final resume PDF before sending job applications.
+The PDF is a placeholder. Add the current resume before making it available as a public download.
 
 ## Deployment
 

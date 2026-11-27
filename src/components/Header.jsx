@@ -18,7 +18,7 @@ export default function Header({ labels, language, onLanguageChange, isDark, onT
               Ayman Abdullatif
             </span>
             <span className="block text-xs text-slate-500 dark:text-slate-400">
-              IT Support Portfolio
+              Engineering Portfolio
             </span>
           </span>
         </a>

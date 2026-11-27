@@ -12,6 +12,7 @@ import {
   copy,
   education,
   experience,
+  fieldExperience,
   personal,
   projects,
   projectValue,
@@ -41,6 +42,21 @@ export default function App() {
       <main>
         <Hero t={t} />
 
+        <Section id="field-service" title="Field Service at Jaten" subtitle="AGV立ち上げ・現場対応">
+          <Timeline items={fieldExperience} />
+          <div className="mt-6 border-l-2 border-teal-600 pl-4 sm:pl-6">
+            <h3 className="text-xl font-semibold">AGV recovery after a sensor fault</h3>
+            <p className="mt-2 max-w-3xl leading-7 text-slate-600 dark:text-slate-300">
+              After a wheel change, I checked each of the four bumper circuits and traced the
+              fault to a disconnected sensor cable. After reconnecting it, I tested all four
+              bumpers and confirmed that the alarm cleared and the AGV returned to service.
+            </p>
+            <ul className="mt-4 list-disc space-y-1 pl-5 text-sm leading-6">
+              {recruiterHighlights.map((item) => <li key={item}>{item}</li>)}
+            </ul>
+          </div>
+        </Section>
+
         <Section id="about" eyebrow="Profile" title={t.aboutTitle} subtitle={t.aboutSubtitle}>
           <div className="grid gap-6 lg:grid-cols-[1fr_0.72fr]">
             <div className="rounded-lg border border-slate-200 bg-white p-6 text-lg leading-8 shadow-soft dark:border-white/10 dark:bg-white/[0.04] dark:text-slate-300">
@@ -61,19 +77,6 @@ export default function App() {
             </div>
           </div>
 
-          <div className="mt-6 rounded-lg border border-slate-200 bg-slate-900 p-6 text-white shadow-soft dark:border-white/10 dark:bg-black">
-            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-sky-300">
-              30-second recruiter summary
-            </p>
-            <div className="mt-4 grid gap-3 md:grid-cols-2">
-              {recruiterHighlights.map((item) => (
-                <div key={item} className="flex gap-3 text-sm leading-6 text-slate-100">
-                  <CheckCircle2 className="mt-0.5 shrink-0 text-teal-300" size={18} aria-hidden="true" />
-                  <span>{item}</span>
-                </div>
-              ))}
-            </div>
-          </div>
         </Section>
 
         <Section
@@ -119,9 +122,8 @@ export default function App() {
 
         <Section id="skills" eyebrow="Support Toolkit" title={t.skillsTitle} subtitle={t.skillsSubtitle}>
           <p className="mb-6 max-w-3xl leading-7 text-slate-600 dark:text-slate-300">
-            Skills are grouped around the work expected in entry-level support roles: user issues
-            first, then operating systems, network basics, monitoring, data handling, and practical
-            tools used to build the portfolio projects.
+            My technical background covers field troubleshooting, customer support, and the IT
+            systems and software behind day-to-day operations.
           </p>
           <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {skillGroups.map((group) => (

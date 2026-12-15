@@ -1,6 +1,6 @@
 # Ayman Abdullatif | Engineering Portfolio
 
-Engineering portfolio for Ayman Abdullatif, focused on field service and industrial automation roles in Japan. It covers AGV commissioning and customer site support at Jaten, earlier electrical and industrial work, and hands-on IT support.
+Engineering portfolio for Ayman Abdullatif, focused on product support, technical support, and IT operations roles in Japan. Featured projects cover spare-parts inventory, internal IT workflows, and helpdesk triage. A Jaten case study shows fault isolation and repair verification in an industrial setting.
 
 The portfolio is designed to be scanned quickly by hiring teams. It emphasizes practical support projects, Windows/Linux troubleshooting foundations, documentation habits, workplace discipline from Japanese technical environments, and English/Japanese readiness without exaggerating experience.
 
@@ -18,6 +18,10 @@ The portfolio is designed to be scanned quickly by hiring teams. It emphasizes p
 - English/Japanese language toggle
 
 ## Featured Projects
+
+### FieldOps
+
+FieldOps grew out of AGV service work at Jaten. The internal tool connects spare-parts stock and vehicle maintenance records. The [public FieldOps demo](https://fieldops-demo-eosin.vercel.app/) recreates the workflow with fictional records. Issue a spare part, check the updated inventory, and find the entry in the vehicle's service history.
 
 ### AI Helpdesk Support Assistant
 

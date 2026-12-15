@@ -49,13 +49,13 @@ export default function Hero({ t }) {
           </div>
 
           <div className="mt-9 flex flex-wrap gap-3">
-            <a className="btn btn-primary" href="#field-service">
-              <ArrowDown size={18} aria-hidden="true" />
-              {t.fieldWork}
-            </a>
-            <a className="btn btn-secondary" href="#projects">
+            <a className="btn btn-primary" href="#projects">
               <ArrowDown size={18} aria-hidden="true" />
               {t.viewProjects}
+            </a>
+            <a className="btn btn-secondary" href="#field-service">
+              <ArrowDown size={18} aria-hidden="true" />
+              {t.fieldWork}
             </a>
             <a
               className="btn btn-secondary"
@@ -90,8 +90,8 @@ export default function Hero({ t }) {
 
           <div className="grid gap-3">
             {[
-                ['Current work', 'AGV commissioning and customer site support at Jaten'],
-                ['Earlier experience', 'Electrical installation, industrial maintenance, Windows/Linux support'],
+                ['Current work', 'Customer-facing AGV commissioning and technical support at Jaten'],
+                ['Earlier experience', 'Windows/Linux support, systems monitoring, and MySQL backup tasks'],
                 ['Customer communication', 'Fluent English and conversational Japanese used directly on site'],
             ].map(([label, value]) => (
               <div

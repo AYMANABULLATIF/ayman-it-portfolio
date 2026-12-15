@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Award, CheckCircle2, GraduationCap } from 'lucide-react';
 import Contact from './components/Contact';
-import FieldJournal from './components/FieldJournal';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import ProjectCard from './components/ProjectCard';
@@ -16,9 +15,7 @@ import {
   fieldExperience,
   personal,
   projects,
-  projectValue,
   quickFit,
-  recruiterHighlights,
   skillGroups,
 } from './data/profile';
 
@@ -43,20 +40,42 @@ export default function App() {
       <main>
         <Hero t={t} />
 
-        <Section id="field-service" title="Field Service at Jaten" subtitle="AGV立ち上げ・現場対応">
-          <Timeline items={fieldExperience} />
-          <div className="mt-6 border-l-2 border-teal-600 pl-4 sm:pl-6">
-            <h3 className="text-xl font-semibold">AGV recovery after a sensor fault</h3>
-            <p className="mt-2 max-w-3xl leading-7 text-slate-600 dark:text-slate-300">
-              After a wheel change, I checked each of the four bumper circuits and traced the
-              fault to a disconnected sensor cable. After reconnecting it, I tested all four
-              bumpers and confirmed that the alarm cleared and the AGV returned to service.
-            </p>
-            <ul className="mt-4 list-disc space-y-1 pl-5 text-sm leading-6">
-              {recruiterHighlights.map((item) => <li key={item}>{item}</li>)}
-            </ul>
+        <Section
+          id="projects"
+          eyebrow="Portfolio Evidence"
+          title={t.projectsTitle}
+          subtitle={t.projectsSubtitle}
+          className="bg-slate-50 dark:bg-slate-900/40"
+        >
+          <div className="space-y-6">
+            {projects.map((project) => (
+              <ProjectCard key={project.title} project={project} labels={t} language={language} />
+            ))}
           </div>
-          <FieldJournal language={language} />
+
+        </Section>
+
+        <Section id="field-service" title={t.fieldTitle} subtitle="AGV立ち上げ・現場対応">
+          <Timeline items={fieldExperience} />
+          <div className="mt-4 max-w-3xl space-y-2 leading-7 text-slate-600 dark:text-slate-300">
+            <p>{t.siteLeadership}</p>
+            <p>{t.earlyRaises}</p>
+          </div>
+          <div className="mt-6 border-l-2 border-teal-600 pl-4 sm:pl-6">
+            <h3 className="text-xl font-semibold">{t.fieldOpsTitle}</h3>
+            <p className="mt-2 max-w-3xl leading-7 text-slate-600 dark:text-slate-300">
+              {t.fieldOpsStory}
+            </p>
+            <a className="mt-3 inline-block font-semibold text-support underline dark:text-sky-300" href="#fieldops">
+              {t.fieldOpsLink}
+            </a>
+          </div>
+          <div className="mt-6 border-l-2 border-teal-600 pl-4 sm:pl-6">
+            <h3 className="text-xl font-semibold">{t.faultTitle}</h3>
+            <p className="mt-2 max-w-3xl leading-7 text-slate-600 dark:text-slate-300">
+              {t.faultDescription}
+            </p>
+          </div>
         </Section>
 
         <Section id="about" eyebrow="Profile" title={t.aboutTitle} subtitle={t.aboutSubtitle}>
@@ -79,47 +98,6 @@ export default function App() {
             </div>
           </div>
 
-        </Section>
-
-        <Section
-          id="projects"
-          eyebrow="Portfolio Evidence"
-          title={t.projectsTitle}
-          subtitle={t.projectsSubtitle}
-          className="bg-slate-50 dark:bg-slate-900/40"
-        >
-          <div className="space-y-6">
-            {projects.map((project) => (
-              <ProjectCard key={project.title} project={project} labels={t} />
-            ))}
-          </div>
-
-          <div className="mt-8 rounded-lg border border-slate-200 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-white/[0.04]">
-            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-support dark:text-sky-300">
-              {t.whySubtitle}
-            </p>
-            <h3 className="mt-2 text-2xl font-semibold text-ink dark:text-white">
-              {t.whyTitle}
-            </h3>
-            <p className="mt-4 max-w-3xl leading-7 text-slate-600 dark:text-slate-300">
-              These projects are not presented as enterprise production systems. They are focused,
-              hands-on simulations built to show how I think through real support tasks: intake,
-              documentation, account/device workflows, incident tracking, and clear communication.
-            </p>
-            <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              {projectValue.map((item) => (
-                <div
-                  key={item}
-                  className="flex gap-3 rounded-md border border-slate-200 bg-slate-50 p-3 dark:border-white/10 dark:bg-slate-900/70"
-                >
-                  <CheckCircle2 className="mt-0.5 shrink-0 text-calm" size={18} aria-hidden="true" />
-                  <span className="text-sm font-medium text-slate-700 dark:text-slate-200">
-                    {item}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </div>
         </Section>
 
         <Section id="skills" eyebrow="Support Toolkit" title={t.skillsTitle} subtitle={t.skillsSubtitle}>
@@ -161,13 +139,8 @@ export default function App() {
                   <p className="mt-2 text-sm font-medium text-slate-500 dark:text-slate-400">
                     {education.school} | {education.year}
                   </p>
-                  <a
-                    className="btn btn-secondary mt-5"
-                    href={personal.certificate}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    View Graduation Certificate
+                  <a className="btn btn-secondary mt-4" href={personal.certificate} target="_blank" rel="noreferrer">
+                    {t.certificateLabel}
                   </a>
                 </div>
               </div>

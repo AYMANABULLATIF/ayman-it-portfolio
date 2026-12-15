@@ -7,11 +7,10 @@ export default function Contact({ t }) {
       <div className="grid gap-6 lg:grid-cols-[1fr_0.9fr]">
         <div>
           <h3 className="text-2xl font-semibold text-ink dark:text-white">
-            Open to field service and automation roles in Japan.
+            {t.contactHeadline}
           </h3>
           <p className="mt-3 max-w-2xl leading-7 text-slate-600 dark:text-slate-300">
-            I bring experience supporting industrial equipment on site, diagnosing faults, and
-            communicating with customers and engineering teams during commissioning and recovery.
+            {t.contactSummary}
           </p>
           <div className="mt-5 grid gap-3 sm:grid-cols-3">
             {['Fluent English', 'Conversational Japanese used on customer sites', 'Cross-team commissioning support'].map((item) => (
@@ -42,7 +41,7 @@ export default function Contact({ t }) {
           <Info icon={<MapPin size={18} />} label="Location" value={personal.location} />
           <Info
             label={t.openTo}
-            value="Field Service Engineering, Industrial Automation, Technical Support"
+            value={t.targetRoles}
           />
         </div>
       </div>

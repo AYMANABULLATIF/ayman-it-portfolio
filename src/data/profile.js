@@ -6,7 +6,6 @@ export const personal = {
   linkedin:
     'https://www.linkedin.com/in/ayman-abdullatif-271ba7309?utm_source=share_via&utm_content=profile&utm_medium=member_ios',
   github: 'https://github.com/AYMANABULLATIF',
-  certificate: 'https://drive.google.com/file/d/1_a1C9IxYbk2Amu5E5Vz9eMps4CQeexGd/view',
   resumePath: '/resume-ayman-abdullatif.pdf',
 };
 
@@ -24,9 +23,8 @@ export const copy = {
     viewProjects: 'View Projects',
     fieldWork: 'See Field Experience',
     fieldTitle: 'Field Service at Jaten',
-    certificateLabel: 'View graduation certificate',
-    siteLeadership: 'I independently led on-site troubleshooting in Japan, working directly with Japanese customer staff and coordinating across departments and international engineering teams. I directed on-site work for a senior engineer with six years of experience.',
-    earlyRaises: 'I received a 25% raise within the first three months in each of my three most recent roles, including after two months on site at Jaten.',
+    certificateOnRequest: 'Graduation certificate available on request.',
+    siteLeadership: 'Led on-site troubleshooting and coordinated repair tasks with Japanese customer staff and overseas engineers.',
     contactHeadline: 'Open to product support and IT operations roles in Japan.',
     contactSummary: 'I bring experience in customer troubleshooting, Windows/Linux support, monitoring, and industrial systems.',
     targetRoles: 'Product Support, Technical Support, IT Operations',
@@ -75,9 +73,8 @@ export const copy = {
     viewProjects: 'プロジェクトを見る',
     fieldWork: '現場経験を見る',
     fieldTitle: 'Jatenでの現場対応',
-    certificateLabel: '卒業証明書を見る',
-    siteLeadership: '日本の現場で自ら不具合対応を主導し、日本語で顧客担当者と直接やり取りしながら、複数の部署や海外の技術チームと連携しました。経験6年の先輩エンジニアにも、現場作業の指示を出しました。',
-    earlyRaises: '直近3つの職務で、いずれも入社から3か月未満で25％の昇給を受けました。Jatenでは現場勤務開始から2か月後でした。',
+    certificateOnRequest: '卒業証明書はご希望に応じて提出できます。',
+    siteLeadership: '現場での不具合対応を主導し、日本の顧客担当者や海外のエンジニアと修理作業を調整しました。',
     contactHeadline: '日本で製品サポート・IT運用の職種を希望しています。',
     contactSummary: '顧客の不具合対応、Windows・Linuxのサポート、システム監視、産業設備の現場対応を経験しています。',
     targetRoles: '製品サポート、テクニカルサポート、IT運用',
@@ -138,7 +135,7 @@ export const fieldExperience = [{
   company: 'Jaten',
   role: 'AGV Field Service & Commissioning',
   location: 'Japan | Unilever Japan customer site',
-  period: 'Current role',
+  period: 'Aug 2026 - Present',
   bullets: [
     'Supported automated guided vehicle (AGV) commissioning across Jaten’s China-based engineering team, where English use was limited, and a primarily Japanese customer team, with project engineering support from Thailand and China.',
     'Communicated directly with Unilever Japan staff using Japanese only for on-site conversations. My Japanese is conversational, and I use it for practical customer communication.',
@@ -312,7 +309,7 @@ export const experience = [
     company: 'Kotobuki Co., Ltd.',
     role: 'Electrical Technician',
     location: 'Japan',
-    period: 'From May 2026',
+    period: '2026',
     relevance: 'Transferable to IT support: technical troubleshooting, safety, accuracy, reporting, Japanese workplace communication',
     bullets: [
       'Technical installation and maintenance work in industrial/construction environments',

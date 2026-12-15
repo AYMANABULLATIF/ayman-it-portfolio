@@ -14,7 +14,6 @@ import {
   education,
   experience,
   fieldExperience,
-  personal,
   projects,
   quickFit,
   skillGroups,
@@ -60,7 +59,6 @@ export default function App() {
           <Timeline items={fieldExperience} />
           <div className="mt-4 max-w-3xl space-y-2 leading-7 text-slate-600 dark:text-slate-300">
             <p>{t.siteLeadership}</p>
-            <p>{t.earlyRaises}</p>
           </div>
           <div className="mt-6 border-l-2 border-teal-600 pl-4 sm:pl-6">
             <h3 className="text-xl font-semibold">{t.fieldOpsTitle}</h3>
@@ -135,9 +133,9 @@ export default function App() {
                   <p className="mt-2 text-sm font-medium text-slate-500 dark:text-slate-400">
                     {education.school} | {education.year}
                   </p>
-                  <a className="btn btn-secondary mt-4" href={personal.certificate} target="_blank" rel="noreferrer">
-                    {t.certificateLabel}
-                  </a>
+                  <p className="mt-4 text-sm text-slate-600 dark:text-slate-300">
+                    {t.certificateOnRequest}
+                  </p>
                 </div>
               </div>
             </article>

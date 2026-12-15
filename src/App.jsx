@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Award, CheckCircle2, GraduationCap } from 'lucide-react';
 import Contact from './components/Contact';
+import FieldJournal from './components/FieldJournal';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import ProjectCard from './components/ProjectCard';
@@ -70,12 +71,7 @@ export default function App() {
               {t.fieldOpsLink}
             </a>
           </div>
-          <div className="mt-6 border-l-2 border-teal-600 pl-4 sm:pl-6">
-            <h3 className="text-xl font-semibold">{t.faultTitle}</h3>
-            <p className="mt-2 max-w-3xl leading-7 text-slate-600 dark:text-slate-300">
-              {t.faultDescription}
-            </p>
-          </div>
+          <FieldJournal language={language} />
         </Section>
 
         <Section id="about" eyebrow="Profile" title={t.aboutTitle} subtitle={t.aboutSubtitle}>
